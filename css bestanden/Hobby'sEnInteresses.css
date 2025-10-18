@@ -1,0 +1,93 @@
+body {
+  background-color: #150578;
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  height: 100vh;
+}
+/* Navigatiebalk */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 70px;
+  background-color: rgba(120, 192, 224, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px 0;
+  z-index: 1000;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+}
+/* Iconen */
+.sidebar a img {
+  width: 40px;
+  height: 40px;
+  border-radius: 18px;
+  transition: transform 0.3s, filter 0.3s;
+  cursor: pointer;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+}
+/*Hover-effect*/
+.sidebar a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+/*Hobbysectie*/
+.hobby-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 100px 0;
+  padding-left: 150px;
+}
+.hobby-card {
+  position: relative;
+  width: 600px;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+}
+.hobby-card:hover {
+  transform: scale(1.05);
+}
+.hobby-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.5);
+}
+/*Overlay tekst*/
+.hobby-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 15px 0;
+  border-radius: 0 0 15px 15px;
+  transition: background 0.3s;
+}
+.hobby-card:hover .overlay {
+  background: rgba(0, 0, 0, 0.8);
+}
+.dm-serif-text-regular {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.dm-serif-text-regular-italic {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
